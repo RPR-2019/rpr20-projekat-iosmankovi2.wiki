@@ -1,6 +1,7 @@
 **Aplikacija za izgradnju CV-a**
 
-**1. Da li će se ovaj CV koristiti isključivo za prijave na posao ili se može koristiti i za prijave na obrazovna mjesta ili stipendije?**\\
+**1. Da li će se ovaj CV koristiti isključivo za prijave na posao ili se može koristiti i za prijave na obrazovna mjesta ili stipendije?**
+
 Izgrađeni CV ne treba nužno biti ograničen za prijave na posao. Možete ostaviti neobavezno polje gdje korisnik unosi kratak opis o sebi i razlog prijave na određenu poziciju, stipendiju i slično.
 
 **2. Šta treba da sadrži CV?**
